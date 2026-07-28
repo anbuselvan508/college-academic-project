@@ -1,0 +1,230 @@
+{
+  "name": "nextjs-postgresql-template",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "dotenv": "17.3.1",
+    "drizzle-orm": "0.45.2",
+    "lucide-react": "^1.27.0",
+    "next": "16.2.6",
+    "pg": "8.20.0",
+    "react": "19.2.6",
+    "react-dom": "19.2.6"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.1.17",
+    "@types/node": "22.19.15",
+    "@types/pg": "8.18.0",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "drizzle-kit": "0.31.10",
+    "eslint": "9.39.4",
+    "eslint-config-next": "16.2.6",
+    "postcss": "8.5.8",
+    "tailwindcss": "4.1.17",
+    "typescript": "5.9.3"
+  }
+}
+const postcssConfig = {
+  plugins: {
+    "@tailwindcss/postcss": {},
+  },
+};
+
+exp
+{
+  "compilerOptions": {
+    "target": "ES2017",
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "esnext"
+    ],
+    "allowJs": false,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "react-jsx",
+    "incremental": true,
+    "baseUrl": ".",
+    "paths": {
+      "@/*": [
+        "./src/*"
+      ]
+    },
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ]
+  },
+  "include": [
+    "next-env.d.ts",
+    "*/.ts",
+    "*/.tsx",
+    ".next/types/*/.ts",
+    ".next/dev/types/*/.ts"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}
+[4:14 pm, 28/07/2026] anbu: {
+  "dialect": "postgresql",
+  "schema": "./src/db/schema.ts",
+  "dbCredentials": {
+    "url": "postgresql://postgres:postgres@127.0.0.1:5432/app_db"
+  }
+}
+[4:14 pm, 28/07/2026] anbu: import { defineConfig, globalIgnores } from "eslint/config";
+import nextCoreWebVitals from "eslint-config-next/core-web-vitals";
+
+export default defineConfig([
+  // Keep the starter on the flat config export that actually runs under the pinned ESLint/Next toolchain.
+  ...nextCoreWebVitals,
+  globalIgnores([".next/*", "out/", "build/*", "next-env.d.ts"]),
+]);
+[4:14 pm, 28/07/2026] anbu: {
+  "name": "nextjs-postgresql-template",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "e…
+import java.util.*;
+
+class Student {
+    String name;
+    String skill;
+
+    Student(String name, String skill) {
+        this.name = name;
+        this.skill = skill;
+    }
+
+    void display() {
+        System.out.println("Name : " + name);
+        System.out.println("Skill: " + skill);
+    }
+}
+
+public class TeamFormation {
+    public static void main(String[] args) {
+        Student s1 = new Student("Anbu", "Java");
+        Student s2 = new Student("Dinesh", "React");
+
+        s1.display();
+        s2.display();
+    }
+}
+class Task {
+    String taskName;
+    String status;
+
+    Task(String taskName) {
+        this.taskName = taskName;
+        status = "Pending";
+    }
+
+    void completeTask() {
+        status = "Completed";
+    }
+
+    void display() {
+        System.out.println(taskName + " : " + status);
+    }
+
+    public static void main(String[] args) {
+        Task t = new Task("Login Page");
+        t.display();
+
+        t.completeTask();
+        t.display();
+    }
+}
+class FileShare {
+    String fileName;
+    int version = 1;
+
+    FileShare(String fileName) {
+        this.fileName = fileName;
+    }
+
+    void uploadNewVersion() {
+        version++;
+    }
+
+    void display() {
+        System.out.println(fileName + " Version : " + version);
+    }
+
+    public static void main(String[] args) {
+        FileShare file = new FileShare("Report.pdf");
+        file.display();
+
+        file.uploadNewVersion();
+        file.display();
+    }
+}
+public class PredictionEngine {
+
+    public static void main(String[] args) {
+
+        int remainingDays = 2;
+        int requiredDays = 5;
+
+        if (requiredDays > remainingDays)
+            System.out.println("High Risk");
+        else
+            System.out.println("Low Risk");
+    }
+}
+class FacultyDashboard {
+
+    public static void main(String[] args) {
+
+        String team = "Team A";
+        int completed = 8;
+        int pending = 2;
+
+        System.out.println("Team : " + team);
+        System.out.println("Completed Tasks : " + completed);
+        System.out.println("Pending Tasks : " + pending);
+    }
+}
+class FacultyDashboard {
+
+    public static void main(String[] args) {
+
+        String team = "Team A";
+        int completed = 8;
+        int pending = 2;
+
+        System.out.println("Team : " + team);
+        System.out.println("Completed Tasks : " + completed);
+        System.out.println("Pending Tasks : " + pending);
+    }
+}
+public class Notification {
+
+    public static void sendNotification(String msg) {
+        System.out.println("Notification : " + msg);
+    }
+
+    public static void main(String[] args) {
+
+        sendNotification("Task deadline is tomorrow.");
+    }
+}
